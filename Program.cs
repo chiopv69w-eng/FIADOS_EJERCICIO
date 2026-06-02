@@ -51,6 +51,7 @@ namespace Registro_De_Ventas_Fiadas
 			{
 				Console.WriteLine("La venta no es fiada");
 			}
+			Console.ReadKey();
 		}
 	}
 }
